@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>김기현 ♥ 임정연 결혼합니다</title>
+
+  <!-- 링크 미리보기(카톡/문자). 크롤러는 JS를 실행하지 않으므로 여기 직접 적어야 합니다. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="김기현 ♥ 임정연 결혼합니다" />
+  <meta property="og:description" content="2027년 2월 13일 토요일 오후 1시" />
+  <meta property="og:image" content="https://seunghee63.github.io/invitation/images/share.jpg" />
+  <meta property="og:url" content="https://seunghee63.github.io/invitation/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Courier+Prime&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <!-- 첫 화면: 봉투 (실링을 누르면 열림) -->
+  <div class="envelope" id="envelope">
+    <div class="env-inner">
+      <div class="env-fold env-fold-l"></div>
+      <div class="env-fold env-fold-r"></div>
+      <div class="env-flap">
+        <p class="env-text">FROM <em>Love All</em><br /><em>to</em> FOREVER</p>
+      </div>
+      <button class="seal" id="seal" aria-label="청첩장 열기">
+        <span class="monogram" id="monogram"></span>
+      </button>
+      <p class="env-hint">TAP TO OPEN</p>
+    </div>
+  </div>
+
+  <main class="card">
+    <!-- 커버 -->
+    <section class="cover">
+      <p class="cover-eyebrow">THE <em>Marriage</em> OF</p>
+      <h1 class="cover-names">
+        <span data-bind="groom.nameEn"></span>
+        <i>&amp;</i>
+        <span data-bind="bride.nameEn"></span>
+      </h1>
+
+      <figure class="cover-photo">
+        <div class="mat perf"><img id="cover-img" alt="" /></div>
+        <!-- 테니스공 도장 -->
+        <svg class="stamp" viewBox="0 0 200 120" aria-hidden="true">
+          <defs><path id="ring" d="M140 60 m-42 0 a42 42 0 1 1 84 0 a42 42 0 1 1 -84 0" /></defs>
+          <g class="waves" fill="none" stroke="currentColor" stroke-width="1.1">
+            <path d="M4 42 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0" />
+            <path d="M4 52 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0" />
+            <path d="M4 62 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0" />
+            <path d="M4 72 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0" />
+          </g>
+          <circle cx="140" cy="60" r="54" fill="#f8f7f4" fill-opacity=".92" stroke="currentColor" stroke-width="1" />
+          <text class="stamp-text"><textPath href="#ring" id="stamp-text" textLength="258" lengthAdjust="spacing"></textPath></text>
+          <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="140" cy="60" r="22" />
+            <path d="M124 45 c10 9 10 21 0 30 M156 45 c-10 9 -10 21 0 30" />
+          </g>
+        </svg>
+      </figure>
+
+      <div class="cover-meta">
+        <p class="script-label">Location</p>
+        <p class="mono" id="cover-loc"></p>
+        <p class="script-label">Date</p>
+        <p class="mono" id="cover-date"></p>
+      </div>
+    </section>
+
+    <!-- 인사말 -->
+    <section class="section reveal">
+      <h2 class="title">Invitation</h2>
+      <p class="greeting" data-bind="greeting.body"></p>
+    </section>
+
+    <!-- 신랑 신부 -->
+    <section class="section band reveal">
+      <div class="couple">
+        <div class="person">
+          <p class="label">Groom</p>
+          <div class="portrait perf"><img id="groom-photo" alt="" /></div>
+          <p class="person-name" id="groom-first"></p>
+        </div>
+        <!-- 테니스 라켓 -->
+        <svg class="racket" viewBox="0 0 30 70" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+            <ellipse cx="15" cy="17" rx="11" ry="14.5" />
+            <path d="M9 5.5v23 M15 2.5v29 M21 5.5v23 M4.5 11h21 M4 17h22 M4.5 23h21" stroke-width=".5" />
+            <path d="M11.5 31 L14 42 M18.5 31 L16 42" />
+            <path d="M14 42 v24 h2 v-24" stroke-width="1.6" />
+          </g>
+        </svg>
+        <div class="person">
+          <p class="label">Bride</p>
+          <div class="portrait perf"><img id="bride-photo" alt="" /></div>
+          <p class="person-name" id="bride-first"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="family" id="family"></div>
+      <hr class="dash" />
+      <p class="family-date" id="family-date"></p>
+      <button class="btn-line" id="contact-open">연락하기</button>
+    </section>
+
+    <!-- 예식 안내 -->
+    <section class="section reveal">
+      <h2 class="title">Wedding Day</h2>
+      <table class="ticket">
+        <tr><th>Location</th><td colspan="3" data-bind="venue.nameEn"></td></tr>
+        <tr><th>Hall</th><td colspan="3" data-bind="venue.hallEn"></td></tr>
+        <tr><th>Date</th><td id="t-date"></td><th>Time</th><td id="t-time"></td></tr>
+      </table>
+      <div class="calendar" id="calendar"></div>
+    </section>
+
+    <!-- 갤러리 -->
+    <section class="section reveal">
+      <h2 class="title">Gallery</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- 오시는 길 -->
+    <section class="section band reveal">
+      <h2 class="title">Location</h2>
+      <p class="venue-name" id="venue-name"></p>
+      <p class="venue-addr" id="venue-addr"></p>
+      <a class="venue-tel" id="venue-tel"></a>
+      <div class="map-buttons">
+        <a id="map-naver" target="_blank" rel="noopener">네이버지도</a>
+        <a id="map-kakao" target="_blank" rel="noopener">카카오맵</a>
+        <a id="map-tmap">티맵</a>
+      </div>
+      <dl class="transport" id="transport"></dl>
+    </section>
+
+    <!-- 마음 전하실 곳 -->
+    <section class="section reveal">
+      <h2 class="title">With Heart</h2>
+      <p class="sub">참석이 어려우신 분들을 위해<br />계좌번호를 기재하였습니다.</p>
+      <div class="accounts" id="accounts"></div>
+    </section>
+
+    <!-- 마무리 / 공유 -->
+    <section class="section closing reveal">
+      <p class="closing-script" data-bind="concept.closing"></p>
+      <p class="closing-names" id="closing-names"></p>
+      <div class="share">
+        <button class="btn-fill" id="share-kakao">카카오톡으로 공유하기</button>
+        <button class="btn-line" id="share-copy">청첩장 주소 복사하기</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 연락하기 모달 -->
+  <div class="modal" id="contact-modal" hidden>
+    <div class="modal-box">
+      <button class="modal-close" aria-label="닫기">×</button>
+      <h3>Contact</h3>
+      <div id="contact-list"></div>
+    </div>
+  </div>
+
+  <!-- 사진 크게 보기 -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="닫기">×</button>
+    <button class="lb-prev" aria-label="이전">‹</button>
+    <img id="lb-img" alt="" />
+    <button class="lb-next" aria-label="다음">›</button>
+    <p class="lb-count" id="lb-count"></p>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

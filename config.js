@@ -8,7 +8,7 @@ window.INVITATION = {
     photo: 'images/groom.jpg',
     phone: '010-3024-5213',
     relation: '장남',
-    father: { name: '故 김경환', phone: '' },
+    father: { name: '故 김병환', phone: '' },
     mother: { name: '장인숙', phone: '010-4736-6213' },
   },
   bride: {

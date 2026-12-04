@@ -85,7 +85,7 @@ window.INVITATION = {
       { role: '신랑', bank: '신한은행', number: '110-227-443335', holder: '김기현', kakaopay: '' },
     ],
     bride: [
-      { role: '신부', bank: '기업은행', number: '069-209862-01-016', holder: '임정연', kakaopay: '' },
+      { role: '신부', bank: '기업은행', number: '069-109862-01-016', holder: '임정연', kakaopay: '' },
       { role: '아버지', bank: '국민은행', number: '701-05-0023-104', holder: '임덕령', kakaopay: '' },
     ],
   },

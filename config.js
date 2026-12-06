@@ -98,6 +98,6 @@ window.INVITATION = {
     kakaoKey: '',
     title: '김기현 ♥ 임정연 결혼합니다',
     description: '2027년 2월 13일 토요일 오후 1시',
-    image: 'https://seunghee63.github.io/invitation/images/share.jpg', // 카톡 공유 썸네일
+    image: 'https://kihyun-jungyoun.github.io/images/share.jpg', // 카톡 공유 썸네일
   },
 };

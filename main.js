@@ -22,12 +22,9 @@
   const EN_WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const EN_MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const enTime = `${h % 12 || 12}:${String(d.getMinutes()).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`;
-  const dotDate = `${d.getFullYear()}. ${d.getMonth() + 1}. ${d.getDate()}.`;
 
   $('cover-loc').innerHTML = `${esc(C.venue.nameEn).toUpperCase()}<br />${esc(C.venue.hallEn).toUpperCase()}`;
   $('cover-date').textContent = `${d.getFullYear()}.${d.getMonth() + 1}.${d.getDate()}.${EN_WEEK[d.getDay()].toUpperCase()} ${enTime}`;
-  $('t-date').textContent = `${dotDate} ${EN_WEEK[d.getDay()]}`;
-  $('t-time').textContent = enTime;
   $('family-date').innerHTML = `${esc(dateText)}<br />${esc(C.venue.name)} ${esc(C.venue.hall)}`;
   $('stamp-text').textContent = C.concept.stamp || '';
 

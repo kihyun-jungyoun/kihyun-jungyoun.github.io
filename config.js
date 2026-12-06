@@ -85,6 +85,7 @@ window.INVITATION = {
   accounts: {
     groom: [
       { role: '신랑', bank: '신한은행', number: '110-227-443335', holder: '김기현', kakaopay: '' },
+      { role: '어머니', bank: '국민은행', number: '652301-01-283774', holder: '장인숙', kakaopay: '' },
     ],
     bride: [
       { role: '신부', bank: '기업은행', number: '069-109862-01-016', holder: '임정연', kakaopay: '' },

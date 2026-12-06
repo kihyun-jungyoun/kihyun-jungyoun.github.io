@@ -73,10 +73,6 @@ img { display: block; }
 .btn-fill { background: var(--ink); color: #fff; }
 
 /* ───────── 예식 안내 ───────── */
-.ticket { width: 100%; border-collapse: collapse; border: 1px solid #b9c3cf; outline: 1px solid #b9c3cf; outline-offset: 4px; margin-bottom: 64px; }
-.ticket th, .ticket td { border: 1px solid #b9c3cf; padding: 10px 10px 8px; height: 50px; }
-.ticket th { font-family: var(--kr); font-weight: 400; font-size: 10px; color: #8796a8; text-align: left; vertical-align: bottom; width: 1%; white-space: nowrap; border-right: 0; }
-.ticket td { font-family: var(--script); font-size: 23px; color: #2b3644; border-left: 0; }
 
 .cal-month { display: flex; justify-content: center; align-items: baseline; gap: 10px; margin-bottom: 26px; }
 .cal-month em { font-family: var(--script); font-style: normal; font-size: 34px; }
